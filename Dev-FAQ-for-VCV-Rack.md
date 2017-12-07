@@ -87,7 +87,7 @@ touch LICENSE
 ```
 ...and at some point [choose a license](https://github.com/blog/1530-choosing-an-open-source-license)
 
-### If you want to make closed source modules like blank panels:
+### How do I also make closed source modules like blank panels?
 For example:
 1. Copy Tutorial to TutorialBlanks
 2. Change [the slug](https://github.com/VCVRack/Tutorial/blob/master/src/Tutorial.cpp#L10) in the new folder from `Tutorial` to `TutorialBlanks` (Don't change the manufacturer)
