@@ -47,9 +47,13 @@ https://github.com/VCVRack/Rack/issues/258
 inputs[MY_INPUT].active
 ```
 
-### How do I make SVGS?
+### How do I make SVGs?
 
 I use [Inkscape](https://inkscape.org/)
+
+### How do I import images into SVGs?
+
+File > Import.  Then right click the image and click Trace Bitmap. Then play with the settings until you get the level of detail you want.
 
 ### Why is my text not showing up on the Module?
 
