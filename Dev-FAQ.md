@@ -10,6 +10,14 @@
 
 * Also this one page cheatsheet [Learn C++ in X Minutes](https://learnxinyminutes.com/docs/c++/)
 
+### How do I build Rack on windows?
+
+[Watch this](https://www.youtube.com/watch?v=Gm2z1fVpsB0)
+
+### How do I build Rack on mac?
+
+[Watch this](https://www.youtube.com/watch?v=Zx0-EeRiBY4)
+
 ### What are the Voltage Standards?
 
 https://vcvrack.com/manual/VoltageStandards.html
