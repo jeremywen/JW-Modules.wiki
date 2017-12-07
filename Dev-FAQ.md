@@ -1,6 +1,6 @@
 ### How do I start making modules:
 
-* Clone the [tutorial module](https://github.com/VCVRack/Tutorial)
+* Read through and [clone](https://help.github.com/articles/set-up-git/) the [tutorial module](https://github.com/VCVRack/Tutorial)
 
 * If you are new to C++, I highly recommend [these YouTube C++ Tutorials](https://www.youtube.com/watch?v=18c3MTX0PK0&list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) by EA developer TheCherno
 
