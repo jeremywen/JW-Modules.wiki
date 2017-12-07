@@ -49,10 +49,6 @@ The values at `inputs[MY_INPUT].value` and `outputs[MY_OUTPUT].value` are simply
 inputs[MY_INPUT].active
 ```
 
-### How can I follow API Changes?
-
-https://github.com/VCVRack/Rack/issues/258
-
 ### How do I make SVGs?
 
 I use [Inkscape](https://inkscape.org/)
@@ -94,6 +90,10 @@ For example:
 1. Copy Tutorial to TutorialBlanks
 2. Change [the slug](https://github.com/VCVRack/Tutorial/blob/master/src/Tutorial.cpp#L10) in the new folder from `Tutorial` to `TutorialBlanks` (Don't change the manufacturer)
 3. Keep the builds separate. (Don't want to accidentally push closed source code)
+
+### How can I follow API Changes?
+
+https://github.com/VCVRack/Rack/issues/258
 
 ### How do I get rid of this harmless error on windows?
 Error
