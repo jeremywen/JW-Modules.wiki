@@ -2,9 +2,13 @@
 
 * Read through and [clone](https://help.github.com/articles/set-up-git/) the [tutorial module](https://github.com/VCVRack/Tutorial)
 
-* If you are new to C++, I highly recommend [these YouTube C++ Tutorials](https://www.youtube.com/watch?v=18c3MTX0PK0&list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) by EA developer TheCherno
-
 * Add your manifest file [here](https://github.com/VCVRack/community) when you are ready to release. (Then users can add your plugin on [https://vcvrack.com](https://vcvrack.com) and hit refresh plugins in rack)
+
+### How do I learn C++:
+
+* I highly recommend [these YouTube C++ Tutorials](https://www.youtube.com/watch?v=18c3MTX0PK0&list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) by EA developer TheCherno
+
+* Also this one page cheatsheet [Learn C++ in X Minutes](https://learnxinyminutes.com/docs/c++/)
 
 ### Voltage Standards
 
