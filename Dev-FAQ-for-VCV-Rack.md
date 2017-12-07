@@ -22,7 +22,7 @@
 
 * Here are some good posts about [Making Audio Plugins](http://www.martin-finke.de/blog/tags/making_audio_plugins.html) by Martin Finke.  These can be used as a C++/DSP reference.  
 
-* Here is another nice blog: [Lucid Mesh](http://sam-koblenski.blogspot.com/search/label/DSP)
+* Here is another nice blog with visuals and detailed explanations: [Lucid Mesh](http://sam-koblenski.blogspot.com/search/label/DSP)
 
 * You might also be interested in [Vult](http://modlfo.github.io/vult/tutorials/) which can generate high performance DSP Code.
 
