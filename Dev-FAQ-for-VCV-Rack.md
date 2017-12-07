@@ -47,6 +47,10 @@ https://github.com/VCVRack/Rack/issues/258
 inputs[MY_INPUT].active
 ```
 
+### How do I make SVGS?
+
+I use [https://inkscape.org/](Inkscape)
+
 ### Why is my text not showing up on the Module?
 
 Text needs to be converted to paths in SVG.
