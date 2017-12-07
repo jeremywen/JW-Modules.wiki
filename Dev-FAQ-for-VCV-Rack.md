@@ -34,7 +34,9 @@ Here is a [good distro](https://ubuntubudgie.org/).
 
 https://github.com/VCVRack/Rack/issues
 
-### What are the Voltage Standards?
+### How do I use Voltages?
+
+The values at `inputs[MY_INPUT].value` and `outputs[MY_INPUT].value` are simply numbers which act like voltages in a hardware system.
 
 https://vcvrack.com/manual/VoltageStandards.html
 
