@@ -16,6 +16,8 @@
 
 * Also this one page cheatsheet [Learn C++ in X Minutes](https://learnxinyminutes.com/docs/c++/)
 
+* You are going to want a good text editor and be comfortable in a terminal.  I use [Sublime Text 3](https://www.sublimetext.com/3) and [iterm2](https://www.iterm2.com/).  [VS Code](https://code.visualstudio.com) is also nice.
+
 ### How do I build Rack on windows?
 
 [Watch this](https://www.youtube.com/watch?v=Gm2z1fVpsB0)
