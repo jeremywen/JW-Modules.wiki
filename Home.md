@@ -4,7 +4,9 @@
 
 * https://github.com/VCVRack/Tutorial
 
-* I highly recommend [these YouTube C++ Tutorials](https://www.youtube.com/watch?v=18c3MTX0PK0&list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) by EA developer TheCherno
+* If you are new to C++, I highly recommend [these YouTube C++ Tutorials](https://www.youtube.com/watch?v=18c3MTX0PK0&list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) by EA developer TheCherno
+
+* Add your manifest file [here](https://github.com/VCVRack/community) when you are ready to release. (Then users can add your plugin on vcvrack.com and hit refresh plugins in rack)
 
 ### Voltage Standards
 
@@ -20,7 +22,9 @@ inputs[MY_INPUT].active
 ```
 ### Things to remember when updating modules:
 
-Don't change the module slug.  Only the name should be changed.
+* Don't change the module slug.  Only the name should be changed.
+
+* Update Your manifest file [here](https://github.com/VCVRack/community)
 
 ### How to build a zip to give to others:
 ```
