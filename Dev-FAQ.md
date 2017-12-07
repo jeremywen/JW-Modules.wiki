@@ -1,34 +1,34 @@
-### How do I start making modules:
+### How do I start making modules?
 
 * Read through and [clone](https://help.github.com/articles/set-up-git/) the [tutorial module](https://github.com/VCVRack/Tutorial)
 
 * Add your manifest file [here](https://github.com/VCVRack/community) when you are ready to release. (Then users can add your plugin on [https://vcvrack.com](https://vcvrack.com) and hit refresh plugins in rack)
 
-### How do I learn C++:
+### How do I learn C++?
 
 * I highly recommend [these YouTube C++ Tutorials](https://www.youtube.com/watch?v=18c3MTX0PK0&list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) by EA developer TheCherno
 
 * Also this one page cheatsheet [Learn C++ in X Minutes](https://learnxinyminutes.com/docs/c++/)
 
-### Voltage Standards
+### What are the Voltage Standards?
 
 https://vcvrack.com/manual/VoltageStandards.html
 
-### Plugin API Updates Thread
+### How can I follow API Changes?
 
 https://github.com/VCVRack/Rack/issues/258
 
-### How to detect when a wire is connected to an input:
+### How do I detect when a wire is connected to an input?
 ```
 inputs[MY_INPUT].active
 ```
-### Things to remember when updating modules:
+### What do I need to do to update modules?
 
 * Don't change the module slug.  Only the name should be changed.  If you change the slug, existing patches with your module will break.
 
 * Update Your manifest file [here](https://github.com/VCVRack/community)
 
-### How to build a zip to give to others:
+### How do I build a zip to give to others?
 ```
 make dist VERSION=v0.5.0
 ```
@@ -46,7 +46,7 @@ For example:
 2. Change [the slug](https://github.com/VCVRack/Tutorial/blob/master/src/Tutorial.cpp#L10) in the new folder from `Tutorial` to `TutorialBlanks` (Don't change the manufacturer)
 3. Keep the builds separate. (Don't want to accidentally push closed source code)
 
-### If you want to get rid of this harmless error on windows:
+### How do I get rid of this harmless error on windows?
 Error
 ```
 ': not a valid identifierline 89: export: `dashless
