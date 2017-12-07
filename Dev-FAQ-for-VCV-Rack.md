@@ -38,7 +38,7 @@ Here is a [good distro](https://ubuntubudgie.org/).
 
 https://github.com/VCVRack/Rack/issues
 
-### How do I use Voltages?
+### How do voltages work?
 
 The values at `inputs[MY_INPUT].value` and `outputs[MY_OUTPUT].value` are simply numbers which act like voltages in a hardware system.
 
