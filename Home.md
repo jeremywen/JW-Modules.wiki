@@ -1,5 +1,11 @@
 # Dev FAQ
 
+### How do I start making modules:
+
+* https://github.com/VCVRack/Tutorial
+
+* I highly recommend these YouTube C++ Tutorials by EA developer TheCherno https://www.youtube.com/watch?v=18c3MTX0PK0&list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb
+
 ### Voltage Standards
 
 https://vcvrack.com/manual/VoltageStandards.html
