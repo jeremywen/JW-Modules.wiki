@@ -36,7 +36,7 @@ https://github.com/VCVRack/Rack/issues
 
 ### How do I use Voltages?
 
-The values at `inputs[MY_INPUT].value` and `outputs[MY_INPUT].value` are simply numbers which act like voltages in a hardware system.
+The values at `inputs[MY_INPUT].value` and `outputs[MY_OUTPUT].value` are simply numbers which act like voltages in a hardware system.
 
 https://vcvrack.com/manual/VoltageStandards.html
 
