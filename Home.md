@@ -1,5 +1,13 @@
 # Dev FAQ
 
+### Voltage Standards
+
+https://vcvrack.com/manual/VoltageStandards.html
+
+### Plugin API Updates Thread
+
+https://github.com/VCVRack/Rack/issues/258
+
 ### How to detect when a wire is connected to an input:
 ```
 inputs[MY_INPUT].active
@@ -22,14 +30,6 @@ For example:
 1. Copy JW-Modules to JW-ModulesBlanks
 2. Change the slug in the new folder from JW-Modules to JW-ModulesBlanks (Don't change the manufacturer)
 3. Keep the builds separate.
-
-### Voltage Standards
-
-https://vcvrack.com/manual/VoltageStandards.html
-
-### Plugin API Updates Thread
-
-https://github.com/VCVRack/Rack/issues/258
 
 ### If you want to get rid of this harmless error on windows:
 Error
