@@ -87,6 +87,8 @@ touch LICENSE
 
 * Don't change the module slug.  Only the name should be changed.  If you change the slug, existing patches with your module will break.
 
+* Don't change the order of the parameters. Existing packages will be affected.
+
 * Update your manifest file [here](https://github.com/VCVRack/community)
 
 ### How do I also make closed source modules like blank panels?
