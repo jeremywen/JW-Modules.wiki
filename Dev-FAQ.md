@@ -18,6 +18,12 @@
 
 [Watch this](https://www.youtube.com/watch?v=Zx0-EeRiBY4)
 
+## How do I build Rack on linux?
+
+You will need gcc, make, cmake, tar, unzip, and maybe more.  Personally I had to install more packages than the [Rack README.md](https://github.com/VCVRack/Rack#setting-up-your-development-environment) says.  So if you run into an error look for a package name, google it, and install it with apt-get.
+
+Here is a [good distro](https://ubuntubudgie.org/).
+
 ### What are the Voltage Standards?
 
 https://vcvrack.com/manual/VoltageStandards.html
