@@ -2,6 +2,8 @@
 
 * Read through and [clone](https://help.github.com/articles/set-up-git/) the [tutorial module](https://github.com/VCVRack/Tutorial)
 
+* You need to [get Rack build first](https://github.com/VCVRack/Rack#setting-up-your-development-environment) before you can start building modules in the `plugins` dir.  So see questions below.
+
 * Add your manifest file [here](https://github.com/VCVRack/community) when you are ready to release. (Then users can add your plugin on [https://vcvrack.com](https://vcvrack.com) and hit refresh plugins in rack)
 
 ### How do I learn C++?
