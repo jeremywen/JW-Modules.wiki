@@ -49,7 +49,7 @@ inputs[MY_INPUT].active
 
 ### How do I make SVGS?
 
-I use [https://inkscape.org/](Inkscape)
+I use [Inkscape](https://inkscape.org/)
 
 ### Why is my text not showing up on the Module?
 
