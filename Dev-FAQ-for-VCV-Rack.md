@@ -20,7 +20,7 @@
 
 ### How do I learn to dsp?
 
-[Here are some good posts](http://www.martin-finke.de/blog/tags/making_audio_plugins.html) on making plugins which can be used as a C++ and DSP reference.  
+[Here are some good posts](http://www.martin-finke.de/blog/tags/making_audio_plugins.html) by Martin Finke on making plugins which can be used as a C++ and DSP reference.  
 
 ### How do I build Rack on windows?
 
