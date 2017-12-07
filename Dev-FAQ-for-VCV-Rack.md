@@ -18,7 +18,7 @@
 
 * You are going to want a good text editor and be comfortable in a terminal.  These are purely a preference and you can pick whatever works for you.  I use [Sublime Text 3](https://www.sublimetext.com/3) and [iterm2](https://www.iterm2.com/).  [VS Code](https://code.visualstudio.com) is also nice.
 
-### How do I learn DSP?
+### How do I learn DSP to generate audio or make effects?
 
 [Here are some good posts](http://www.martin-finke.de/blog/tags/making_audio_plugins.html) by Martin Finke on making plugins which can be used as a C++ and DSP reference.  
 
