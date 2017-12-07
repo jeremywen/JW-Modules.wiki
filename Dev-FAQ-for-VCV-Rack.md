@@ -1,3 +1,5 @@
+*Questions are sorted from just starting out all the way to sharing your modules.*
+
 ### How do I start making modules?
 
 * Read through and [clone](https://help.github.com/articles/set-up-git/) the [tutorial module](https://github.com/VCVRack/Tutorial)
