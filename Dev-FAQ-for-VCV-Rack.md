@@ -1,4 +1,4 @@
-*Questions are sorted from just starting out all the way to sharing your modules.*
+***Questions are sorted from just starting out up to sharing your modules.***
 
 ### How do I start making modules?
 
