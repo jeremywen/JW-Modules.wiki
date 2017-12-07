@@ -42,6 +42,8 @@ NOTE: glibc 2.23 is required to run Rack binaries
 
 Here is a [good distro](https://ubuntubudgie.org/).
 
+For Ubuntu based distributions you need to install these as well: `libx11-dev libgl1-mesa-dev libxrandr-dev libxcursor-dev libxinerama-dev zlib1g-dev libasound-dev g++ libglu1-mesa-dev libgtk2.0-dev`.
+
 ### How do voltages work?
 
 The values at `inputs[MY_INPUT].value` and `outputs[MY_OUTPUT].value` are simply numbers which act like voltages in a hardware system.
