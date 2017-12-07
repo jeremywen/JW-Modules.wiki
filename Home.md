@@ -18,6 +18,9 @@ https://github.com/VCVRack/Rack/issues/258
 ```
 inputs[MY_INPUT].active
 ```
+### Things to remember when updating modules:
+
+Don't change the module slug.  Only the name should be changed.
 
 ### How to build a zip to give to others:
 ```
