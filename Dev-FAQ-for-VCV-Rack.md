@@ -71,9 +71,9 @@ Text needs to be converted to paths in SVG.
 
 ### How do I build a zip to give to others?
 ```
-make dist VERSION=v0.5.0
+make dist VERSION=0.5.0
 ```
-This will make a zip file here `dist/module-v0.5.0.zip`
+This will make a zip file here `dist/MyPlugin-0.5.0-myarch.zip`
 
 The name is based on the value inside the `Makefile`
 
