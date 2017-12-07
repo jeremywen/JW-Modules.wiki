@@ -2,7 +2,7 @@
 
 ### How do I start making modules?
 
-* [Clone](https://help.github.com/articles/set-up-git/) the [tutorial module](https://github.com/VCVRack/Tutorial) into `Rack/plugins` Read the [README.md](https://github.com/VCVRack/Tutorial/blob/master/README.md)
+* [Clone](https://help.github.com/articles/set-up-git/) the [tutorial module](https://github.com/VCVRack/Tutorial) into `Rack/plugins` Read the [README.md](https://github.com/VCVRack/Tutorial/blob/master/README.md) I would modify the Tutorial Module until I had something I liked.
 
 * You need to [get Rack build first](https://github.com/VCVRack/Rack#setting-up-your-development-environment) before you can start building modules in the `plugins` dir.  So see questions below.
 
