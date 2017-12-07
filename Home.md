@@ -22,7 +22,7 @@ inputs[MY_INPUT].active
 ```
 ### Things to remember when updating modules:
 
-* Don't change the module slug.  Only the name should be changed.
+* Don't change the module slug.  Only the name should be changed.  If you change the slug, existing patches with your module will break.
 
 * Update Your manifest file [here](https://github.com/VCVRack/community)
 
