@@ -40,8 +40,8 @@ touch LICENSE
 ```
 ### If you want to make closed source modules like blank panels:
 For example:
-1. Copy JW-Modules to JW-ModulesBlanks
-2. Change the slug in the new folder from JW-Modules to JW-ModulesBlanks (Don't change the manufacturer)
+1. Copy Tutorial to TutorialBlanks
+2. Change [the slug](https://github.com/VCVRack/Tutorial/blob/master/src/Tutorial.cpp#L10) in the new folder from `Tutorial` to `TutorialBlanks` (Don't change the manufacturer)
 3. Keep the builds separate.
 
 ### If you want to get rid of this harmless error on windows:
