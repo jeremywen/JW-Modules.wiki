@@ -40,14 +40,14 @@ The values at `inputs[MY_INPUT].value` and `outputs[MY_OUTPUT].value` are simply
 
 [Read more about that](https://vcvrack.com/manual/VoltageStandards.html)
 
-### How can I follow API Changes?
-
-https://github.com/VCVRack/Rack/issues/258
-
 ### How do I detect when a wire is connected to an input?
 ```
 inputs[MY_INPUT].active
 ```
+
+### How can I follow API Changes?
+
+https://github.com/VCVRack/Rack/issues/258
 
 ### How do I make SVGs?
 
