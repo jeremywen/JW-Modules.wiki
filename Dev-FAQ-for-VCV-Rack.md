@@ -28,6 +28,10 @@ NOTE: glibc 2.23 is required to run Rack binaries
 
 Here is a [good distro](https://ubuntubudgie.org/).
 
+### How do I report problems with building or using Rack?
+
+https://github.com/VCVRack/Rack/issues
+
 ### What are the Voltage Standards?
 
 https://vcvrack.com/manual/VoltageStandards.html
