@@ -1,5 +1,3 @@
-# Dev FAQ
-
 ### How do I start making modules:
 
 * https://github.com/VCVRack/Tutorial
