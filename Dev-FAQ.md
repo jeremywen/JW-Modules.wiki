@@ -1,1 +1,0 @@
-Now here -> https://github.com/jeremywen/JW-Modules/wiki/Dev-FAQ-for-VCV-Rack
