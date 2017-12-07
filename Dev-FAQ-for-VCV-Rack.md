@@ -69,12 +69,6 @@ Text needs to be converted to paths in SVG.
 
 *From Michael Hetrick:* "...Use Export As... instead of Save As... Then use the following settings: Inline Style, Convert to Outlines, Embed, Layer Name, 5. Disable Minify and Responsive. If that doesn't work for you, start with just MyModule.svg (the one in the tutorial repo) re-export it to verify that at least the basic file works. After that, add in your elements one by one and export each time until you figure out which element is broken."
 
-### What do I need to remember when updating modules?
-
-* Don't change the module slug.  Only the name should be changed.  If you change the slug, existing patches with your module will break.
-
-* Update Your manifest file [here](https://github.com/VCVRack/community)
-
 ### How do I build a zip to give to others?
 ```
 make dist VERSION=v0.5.0
@@ -88,6 +82,12 @@ The name is based on the value inside the `Makefile`
 touch LICENSE
 ```
 ...and at some point [choose a license](https://github.com/blog/1530-choosing-an-open-source-license)
+
+### What do I need to remember when updating modules?
+
+* Don't change the module slug.  Only the name should be changed.  If you change the slug, existing patches with your module will break.
+
+* Update Your manifest file [here](https://github.com/VCVRack/community)
 
 ### How do I also make closed source modules like blank panels?
 For example:
