@@ -20,7 +20,11 @@
 
 ### How do I learn DSP to generate audio or make effects?
 
-[Here are some good posts](http://www.martin-finke.de/blog/tags/making_audio_plugins.html) by Martin Finke on making plugins which can be used as a C++ and DSP reference.  
+* Here are some good posts about [Making Audio Plugins](http://www.martin-finke.de/blog/tags/making_audio_plugins.html) by Martin Finke.  Can be used as a C++ and DSP reference.  
+
+* Here is a free online book: [The DSP Guide](http://www.dspguide.com/)
+
+* You might also be interested in [Vult](http://modlfo.github.io/vult/tutorials/) which can generate high performance DSP Code.
 
 ### How do I build Rack on windows?
 
