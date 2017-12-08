@@ -52,7 +52,8 @@ The values at `inputs[MY_INPUT].value` and `outputs[MY_OUTPUT].value` are simply
 
 ### How do I know what size my module should be?
 
-A 1U module should be 15x380. Thus the width of a module should be a factor of 15. So these two values are defined for you:
+1HP == 15px
+3U == 380px
 
 ```
 #define RACK_GRID_WIDTH 15
