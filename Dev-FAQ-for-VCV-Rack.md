@@ -66,7 +66,8 @@ inputs[MY_INPUT].active
 
 ### How do I make SVGs?
 
-I use [Inkscape](https://inkscape.org/)
+- [Inkscape](https://inkscape.org/) is a free and open source alternative. Works perfect on Linux and Windows, in Mac it does not feel native.
+- [Affinity Designer](https://affinity.serif.com/en-us/designer/) it's a very affordable (around $50) alternative comparable to Illustrator. It works perfect on Mac and Windows. See how to export for VCV below.
 
 ### How do I import images into SVGs?
 
@@ -79,6 +80,10 @@ Text needs to be converted to paths in SVG.
 ### How do I use Adobe Illustrator to make SVGs?
 
 *From Michael Hetrick:* "...Use Export As... instead of Save As... Then use the following settings: Inline Style, Convert to Outlines, Embed, Layer Name, 5. Disable Minify and Responsive. If that doesn't work for you, start with just MyModule.svg (the one in the tutorial repo) re-export it to verify that at least the basic file works. After that, add in your elements one by one and export each time until you figure out which element is broken."
+
+### How do I use Affinity Designer to make SGVs?
+
+Use `File->Export` select `SVG` and click in `More` to define the following settings: `Export Text as Curves` active, `Use relative coordinates` active, and disable `Set Viewbox`. Save this preset for future use.
 
 ### How do I build a zip to give to others?
 ```
@@ -98,7 +103,7 @@ touch LICENSE
 
 * Don't change the module slug.  Only the name should be changed.  If you change the slug, existing patches with your module will break.
 
-* Don't change the order of the parameters. Existing packages will be affected.
+* Don't change the order of the parameters. Existing patches will be affected.
 
 * Update your manifest file [here](https://github.com/VCVRack/community)
 
