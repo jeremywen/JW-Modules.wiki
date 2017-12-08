@@ -53,6 +53,7 @@ The values at `inputs[MY_INPUT].value` and `outputs[MY_OUTPUT].value` are simply
 ### How do I know what size my module should be?
 
 1HP == 15px
+
 3U == 380px
 
 ```
