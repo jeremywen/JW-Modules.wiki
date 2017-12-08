@@ -50,6 +50,15 @@ The values at `inputs[MY_INPUT].value` and `outputs[MY_OUTPUT].value` are simply
 
 [Read more about that](https://vcvrack.com/manual/VoltageStandards.html)
 
+### How do I pick a size?
+
+Comment from the code: "A 1U module should be 15x380. Thus the width of a module should be a factor of 15."
+
+These two values are defined for you:
+
+#define RACK_GRID_WIDTH 15
+#define RACK_GRID_HEIGHT 380
+
 ### How do I detect when a wire is connected to an input?
 ```
 inputs[MY_INPUT].active
