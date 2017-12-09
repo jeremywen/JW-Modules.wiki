@@ -98,6 +98,8 @@ Here is a [gist](https://gist.github.com/AndrewBelt/303a4f2eedd0618bbacd10dd133c
 make debug
 ```
 
+This starts [GDB](http://sourceware.org/gdb/current/onlinedocs/gdb/)
+
 ### How do I build a zip to give to others?
 ```
 make dist VERSION=0.5.0
