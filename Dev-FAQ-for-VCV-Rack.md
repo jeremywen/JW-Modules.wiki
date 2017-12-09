@@ -95,7 +95,7 @@ This will make a zip file here `dist/MyPlugin-0.5.0-myarch.zip`
 
 The name is based on the value inside the `Makefile`
 
-### Run this first if there is an error about a missing LICENSE file:
+### What do I do about this error about a missing LICENSE file?
 ```
 touch LICENSE
 ```
