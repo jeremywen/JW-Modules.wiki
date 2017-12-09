@@ -16,7 +16,7 @@
 
 * Also this one page cheatsheet [Learn C++ in X Minutes](https://learnxinyminutes.com/docs/c++/)
 
-* You are going to want a good text editor and be comfortable in a terminal.  These are purely a preference and you can pick whatever works for you.  I use [Sublime Text 3](https://www.sublimetext.com/3) and [iterm2](https://www.iterm2.com/).  [VS Code](https://code.visualstudio.com) is also nice.
+* You are going to want a good text editor and be comfortable in a terminal.  These are purely a preference and you can pick whatever works for you.  [Sublime Text 3](https://www.sublimetext.com/3), [iterm2](https://www.iterm2.com/), and [VS Code](https://code.visualstudio.com) are good tools.
 
 ### How do I learn DSP to generate audio or make effects?
 
