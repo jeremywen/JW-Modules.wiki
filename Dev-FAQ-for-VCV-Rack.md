@@ -88,6 +88,10 @@ Text needs to be converted to paths in SVG.
 
 Use `File->Export` select `SVG` and click in `More` to define the following settings: `Export Text as Curves` active, `Use relative coordinates` active, and disable `Set Viewbox`. Save this preset for future use.
 
+### How can I use svg to generate C++ code?
+
+Here is a [gist](https://gist.github.com/AndrewBelt/303a4f2eedd0618bbacd10dd133c4b81) by Andrew Belt
+
 ### How do I debug?
 
 ```
