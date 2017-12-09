@@ -28,11 +28,12 @@
 
 ### How do I build Rack on windows?
 
-[Watch this](https://www.youtube.com/watch?v=Gm2z1fVpsB0)
+[Watch this](https://www.youtube.com/watch?v=Gm2z1fVpsB0) video tutorial by Leonardo Laguna Ruiz
+ 
 
 ### How do I build Rack on mac?
 
-[Watch this](https://www.youtube.com/watch?v=Zx0-EeRiBY4)
+[Watch this](https://www.youtube.com/watch?v=Zx0-EeRiBY4) video tutorial by Leonardo Laguna Ruiz
 
 ### How do I build Rack on linux?
 
