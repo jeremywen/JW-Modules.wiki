@@ -88,6 +88,12 @@ Text needs to be converted to paths in SVG.
 
 Use `File->Export` select `SVG` and click in `More` to define the following settings: `Export Text as Curves` active, `Use relative coordinates` active, and disable `Set Viewbox`. Save this preset for future use.
 
+### How do I debug?
+
+```
+make debug
+```
+
 ### How do I build a zip to give to others?
 ```
 make dist VERSION=0.5.0
