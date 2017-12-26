@@ -86,7 +86,7 @@ Text needs to be converted to paths in SVG.
 
 *From Michael Hetrick:* "...Use Export As... instead of Save As... Then use the following settings: Inline Style, Convert to Outlines, Embed, Layer Name, 5. Disable Minify and Responsive. If that doesn't work for you, start with just MyModule.svg (the one in the tutorial repo) re-export it to verify that at least the basic file works. After that, add in your elements one by one and export each time until you figure out which element is broken."
 
-### How do I use Affinity Designer to make SGVs?
+### How do I use Affinity Designer to make SVGs?
 
 Use `File->Export` select `SVG` and click in `More` to define the following settings: `Export Text as Curves` active, `Use relative coordinates` active, and disable `Set Viewbox`. Save this preset for future use.
 
