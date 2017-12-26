@@ -70,6 +70,7 @@ inputs[MY_INPUT].active
 ### How do I make SVGs?
 
 - [Inkscape](https://inkscape.org/) is a free and open source alternative. Works perfect on Linux and Windows, in Mac it does not feel native.
+- [Gravit Designer](https://www.designer.io/) is another free editor that can be used online or on Mac/Win/Linux.
 - [Affinity Designer](https://affinity.serif.com/en-us/designer/) it's a very affordable (around $50) alternative comparable to Illustrator. It works perfect on Mac and Windows. See how to export for VCV below.
 
 ### How do I import images into SVGs?
