@@ -117,8 +117,8 @@ The name is based on the value inside the `Makefile`
 
 ### How can I remove mac os files from a zip?
 ```
-zip -d yourpluginpackage.zip __MACOSX/*
-zip -d yourpluginpackage.zip */.DS_Store
+zip -d MyPlugin-0.5.0-myarch.zip __MACOSX/*
+zip -d MyPlugin-0.5.0-myarch.zip */.DS_Store
 ```
 
 ### What do I do about this error about a missing LICENSE file?
