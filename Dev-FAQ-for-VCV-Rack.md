@@ -62,9 +62,10 @@ The values at `inputs[MY_INPUT].value` and `outputs[MY_OUTPUT].value` are simply
 #define RACK_GRID_HEIGHT 380
 ```
 
-### How do I detect when a wire is connected to an input?
+### How do I detect when a wire is connected to an input or an output?
 ```
 inputs[MY_INPUT].active
+outputs[MY_OUTPUT].active
 ```
 
 ### How do I make SVGs?
