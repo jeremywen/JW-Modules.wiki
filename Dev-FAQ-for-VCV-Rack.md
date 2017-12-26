@@ -101,12 +101,25 @@ make debug
 This starts [GDB](http://sourceware.org/gdb/current/onlinedocs/gdb/)
 
 ### How do I build a zip to give to others?
+
+If VERSION is defined in your `Makefile` like the [Tutorial](https://github.com/VCVRack/Tutorial/blob/master/Makefile#L2):
+```
+make dist
+```
+
+If VERSION is not defined in your `Makefile` like the old Tutorial:
 ```
 make dist VERSION=0.5.0
 ```
 This will make a zip file here `dist/MyPlugin-0.5.0-myarch.zip`
 
 The name is based on the value inside the `Makefile`
+
+### How can I remove mac os files from a zip?
+```
+zip -d yourpluginpackage.zip __MACOSX/*
+zip -d yourpluginpackage.zip */.DS_Store
+```
 
 ### What do I do about this error about a missing LICENSE file?
 ```
