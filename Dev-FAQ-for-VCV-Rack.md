@@ -117,6 +117,14 @@ This will make a zip file here `dist/MyPlugin-0.5.0-myarch.zip`
 
 The name is based on the value inside the `Makefile`
 
+### How can I merge the zip files from each OS?
+
+Download [this gist](https://gist.github.com/AndrewBelt/2c8fbe4ca24231a147e348391fa747d6) and run this:
+
+```
+./zipmerge.sh MyPlugin-0.5.0.zip MyPlugin-0.5.0-*.zip
+```
+
 ### How can I remove mac os files from a zip?
 ```
 zip -d MyPlugin-0.5.0-myarch.zip __MACOSX/*
