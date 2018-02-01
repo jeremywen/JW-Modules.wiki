@@ -176,3 +176,9 @@ pacman -S gettext
 ```
 
 Thanks to Iūstus Henryson's post here https://www.facebook.com/groups/vcvrack/permalink/138808273445992/
+
+### How do I statically link against a library?
+Passing `-lfoobar` to the compiler will prefer linking against the dynamic version of a library. To link against a static version of a library pass the full path to the static version, e.g. `/usr/local/Cellar/libusb/1.0.21/lib/libusb-1.0.a`. If using a package that supports `pkg-config`, this make snippet might be helpful for determining the full path to a static library.
+```make
+LDFLAGS +=$(shell pkg-config --variable=libdir libusb-1.0)/libusb-1.0.a
+```
